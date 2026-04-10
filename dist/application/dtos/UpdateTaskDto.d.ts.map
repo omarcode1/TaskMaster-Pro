@@ -1,0 +1,1 @@
+{"version":3,"file":"UpdateTaskDto.d.ts","sourceRoot":"","sources":["../../../src/application/dtos/UpdateTaskDto.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,UAAU,EAAE,MAAM,uCAAuC,CAAC;AAEnE;;GAEG;AACH,qBAAa,aAAa;IAKxB,KAAK,CAAC,EAAE,MAAM,CAAC;IAMf,WAAW,CAAC,EAAE,MAAM,GAAG,IAAI,CAAC;IAI5B,MAAM,CAAC,EAAE,UAAU,CAAC;CACrB"}

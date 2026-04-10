@@ -1,0 +1,1 @@
+{"version":3,"file":"TaskNotFoundError.d.ts","sourceRoot":"","sources":["../../../src/domain/errors/TaskNotFoundError.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,WAAW,EAAE,MAAM,eAAe,CAAC;AAE5C;;GAEG;AACH,qBAAa,iBAAkB,SAAQ,WAAW;aACpB,MAAM,EAAE,MAAM;gBAAd,MAAM,EAAE,MAAM;CAG3C"}

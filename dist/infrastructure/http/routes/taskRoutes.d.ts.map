@@ -1,0 +1,1 @@
+{"version":3,"file":"taskRoutes.d.ts","sourceRoot":"","sources":["../../../../src/infrastructure/http/routes/taskRoutes.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,MAAM,EAAE,MAAM,SAAS,CAAC;AAKjC,OAAO,EAAE,cAAc,EAAE,MAAM,+BAA+B,CAAC;AAG/D;;GAEG;AACH,wBAAgB,gBAAgB,CAAC,UAAU,EAAE,cAAc,GAAG,MAAM,CAmBnE"}
